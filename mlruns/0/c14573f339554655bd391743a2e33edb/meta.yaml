@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/bayir/Desktop/Mlops_Project/mlruns/0/c14573f339554655bd391743a2e33edb/artifacts
+end_time: 1761040693551
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c14573f339554655bd391743a2e33edb
+run_name: exultant-calf-647
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761040693379
+status: 3
+tags: []
+user_id: bayir

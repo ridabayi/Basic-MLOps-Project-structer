@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/bayir/Desktop/Mlops_Project/mlruns/0/a974990420224ca994803ca59fdf2c15/artifacts
+end_time: 1761039278732
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a974990420224ca994803ca59fdf2c15
+run_name: youthful-smelt-431
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761039278490
+status: 3
+tags: []
+user_id: bayir
